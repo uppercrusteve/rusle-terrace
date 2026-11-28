@@ -56,7 +56,7 @@ K = 0.1317 · K_US
 
 - `SAN`、`SIL`、`CLA` 为砂、粉、黏粒的质量百分数（0–100，三者合计 100 ± 1）。
 - `C` 为有机碳**质量分数**（`organic_carbon_pct / 100`，输入按 % 给出）。
-- `SNI = 1 − SAN/100`。
+- `SNI = 1 − SAN/100`.
 - `0.1317` 是把美制单位（ton acre h / (100 ft ton acre in)）换算到 SI 的系数。
 - 出处：Williams (1995)；单位换算见 Renard et al. (1997) 附录。
 - 实现：`factors.py::k_factor`。校验三项质地均在 0–100、有机碳在 0–100、`SIL + CLA > 0`。
